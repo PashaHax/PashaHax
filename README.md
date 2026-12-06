@@ -1,6 +1,6 @@
 ### Hi, I'm Guri Morina
 
-Computer Science senior at NYIT (B.S. CS, Business minor, May 2027), based in New York City, on NYIT's honor lists for four semesters (Dean's List once, Presidential List three times). I build machine learning systems, full-stack apps, and embedded hardware, and I like projects where software meets the physical world.
+Computer Science senior at NYIT (B.S. CS, Business minor, May 2027), based in New York City. I've made NYIT's honor lists four semesters (Dean's List once, Presidential List three times). I build machine learning systems, full-stack apps, and embedded hardware, and I like projects where software meets the physical world.
 
 #### Currently building
 
